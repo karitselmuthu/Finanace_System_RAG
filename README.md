@@ -1,4 +1,5 @@
 # RAG System — PDF Transaction Analyzer
+[![Top language](https://img.shields.io/github/languages/top/karitselmuthu/Finanace_System_RAG?style=flat-square)](https://github.com/karitselmuthu/Finanace_System_RAG/languages)
 
 A Retrieval-Augmented Generation (RAG) system that ingests PDF bank/transaction statements, extracts credit and debit entries, stores them as vector embeddings, and answers natural-language queries about transactions via a chat interface.
 
